@@ -3,22 +3,26 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:10:06Z",
+  "generated_at": "2026-12-16T05:15:14Z",
   "installation_id": "00382335-76a7-4eaa-9a64-e956e1db3781",
   "integrity_flags": [],
-  "log_head_hash": "3ea009db76637b998914a06bc0b934ab15fc1276610e63bee42fb3500beba10c",
-  "log_head_seq": 2,
-  "previous_commit": null,
-  "previous_snapshot_hash": null,
+  "log_head_hash": "c1b2481245a1a195adfe78cd35cd9fee4914dfd03aa9776791b4127d71ab3169",
+  "log_head_seq": 4,
+  "previous_commit": "bda90f294f1f928b3d1fe182a977ea04e24fc29f",
+  "previous_snapshot_hash": "20d56d1ff9dccb5455b65feddc65749d864efcefa59b1cae89e33d535cb83196",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c55039e4-9ce3-41f3-99bf-755c3c188105",
+  "snapshot_id": "0c68edf8-57a6-4cbe-8701-1710f88562fd",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-16T05:10:04Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-16T05:13:04Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -50,7 +54,7 @@
           },
           {
             "activity_id": "m1-doubling",
-            "attempts": 2,
+            "attempts": 3,
             "best_score": {
               "max": 1,
               "score": 1
@@ -83,9 +87,12 @@
           },
           {
             "activity_id": "m1-predict-steps",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-two-sum",
@@ -100,7 +107,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -554,7 +561,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 8
+    "xp_total": 14
   },
   "work_files": []
 }
