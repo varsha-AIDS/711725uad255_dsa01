@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-17T07:51:04Z",
+  "generated_at": "2026-12-17T07:52:00Z",
   "installation_id": "00382335-76a7-4eaa-9a64-e956e1db3781",
   "integrity_flags": [],
-  "log_head_hash": "21f9ad0297f44c3bdb4644460ee2b4907de4a0d9b81d4f47cc7043125c5fbb4e",
-  "log_head_seq": 121,
-  "previous_commit": "77a303c1704278baeb1621435651e1df64d6b1c2",
-  "previous_snapshot_hash": "7124575c5b5c26604140caae16ac42e685dffe03e9bee68ca52689d2ed595665",
+  "log_head_hash": "dfb057a793981496e63b72dfe2cc5db87cfcc31af5f083eced03feac51d5b175",
+  "log_head_seq": 122,
+  "previous_commit": "1d4ff3e991801382d9365c35c849eaa7931a93c6",
+  "previous_snapshot_hash": "0786fc6f2481e06e28cca5c7766f8805a0e94dfc7615003033de4018b7cee925",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "1cf82e34-e5c7-4abf-99f2-fac069a6ca0c",
+  "snapshot_id": "0a5593a1-6bb3-4e7c-9e7a-fdbb0b8cce70",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -619,9 +619,12 @@
         "activities": [
           {
             "activity_id": "m6-climbing-stairs",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-match-clues",
@@ -747,13 +750,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 421
+    "xp_total": 426
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -778,6 +781,7 @@
     "work/m5-recursion-trees-grids/m5-islands.py",
     "work/m5-recursion-trees-grids/m5-max-depth.py",
     "work/m5-recursion-trees-grids/m5-power-of-two.py",
+    "work/m6-revision-lab/m6-climbing-stairs.py",
     "work/m6-revision-lab/m6-search-insert.py",
     "work/m6-revision-lab/m6-two-sum.py",
     "work/m6-revision-lab/m6-valid-anagram.py"
